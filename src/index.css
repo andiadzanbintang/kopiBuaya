@@ -1,0 +1,32 @@
+/* src/index.css */
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700;800&display=swap');
+
+@theme {
+  /* Hijau Hutan */
+  --color-croc-dark: #1e4a0f;
+  --color-croc-green: #2e6417;
+  --color-croc-light: #3d8520;
+  --color-croc-lighter: #5aa335;
+  --color-croc-lightest: #a3d48a;
+  --color-croc-pale: #ddefd3;
+  --color-croc-cream: #f0f2e9;
+
+  /* Biru Laut (deep navy) */
+  --color-swamp: #003b6b;
+  --color-navy: #00507a;
+  --color-navy-light: #1a6d9a;
+
+  /* Coklat Sedang */
+  --color-mud: #7a4900;
+  --color-gold: #7a4900;
+  --color-gold-light: #a36200;
+
+  /* Ivory */
+  --color-ivory: #f0f2e9;
+  --color-ivory-dark: #e2e6d6;
+
+  --font-display: 'Fredoka One', cursive;
+  --font-body: 'Nunito', sans-serif;
+}
